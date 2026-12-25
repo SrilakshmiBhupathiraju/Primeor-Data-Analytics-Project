@@ -38,3 +38,9 @@ and visualization using Excel, SQL, and Power BI.
 
 ### Dashboard - Page 3
 ![dashboard Page 3](dashboard.page3.png)
+
+## Key Business Insights
+
+- Central recorded the highest regional sales at 2,824,694.
+- Technology was the most profitable category, with approximately 664,668 in profit.
+- Consumer was the highest-sales customer segment, generating 6,510,904 in sales.
